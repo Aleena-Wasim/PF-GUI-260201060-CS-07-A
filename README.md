@@ -2,7 +2,6 @@
 # Hot Air Balloon Pixel Art Gallery
 
 **Created by:** Aleena Wasim
-**Registration Number:** 260201060
 **Section:** CS 07-A
 
 ## Project Description
