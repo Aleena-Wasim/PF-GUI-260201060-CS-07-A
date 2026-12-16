@@ -1,4 +1,4 @@
-# PF-GUI-260201060-CS-07-A-
+# PF-GUI-260201060-CS-07-A
 # Hot Air Balloon Pixel Art Gallery
 
 **Created by:** Aleena Wasim
