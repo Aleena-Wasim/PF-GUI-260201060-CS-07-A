@@ -19,7 +19,7 @@ This project is a Hot Air Balloon Pixel Art Gallery created using C++ and the Ra
 - MinGW-w64 (for Windows executable)
 
 ## Executable
-`ballon.exe` is statically linked, so separate Raylib and MinGW runtime DLLs are not required.
+`main.exe` is statically linked, so separate Raylib and MinGW runtime DLLs are not required.
 
 ## Build Command (Linux / WSL)
 g++ main.cpp -o main -lraylib -lX11 -lGL -lm -lpthread -ldl -lrt
